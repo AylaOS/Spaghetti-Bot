@@ -13,6 +13,8 @@ TITLE = "Solo/Duo Leaderboard"
 MEDALS = {1: "🥇", 2: "🥈", 3: "🥉"}
 
 
+
+"""NOTE: Update leaderboare; pass tables -> for multiple leaderboard function"""
 class Leaderboard(commands.Cog):
     def __init__(self, bot):
         self.bot = bot

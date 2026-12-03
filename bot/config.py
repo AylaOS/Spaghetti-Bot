@@ -14,6 +14,7 @@ LEADERBOARD_CHANNEL_ID = os.environ["LEADERBOARD_CHANNEL_ID"]
 PLAYERS=[
     ("Ayla","BOT"), #<name>,<tag>
     #("BedroomAthletics","V21"),
+<<<<<<< HEAD
     ("Bushido Brown","NA12"),
     ("SNAIL TRAIL", "SQRT"),
     ("WawaSkittletit", "WEEWA"),
@@ -24,4 +25,15 @@ PLAYERS=[
     ("Sukuna","TAWG"),
     ("Nick","Milio"),
     ("robin is mommy", "nico")
+=======
+    ("SNAIL TRAIL", "SQRT"),
+    ("WawaSkittletit","Weewa"),
+    ("FOOT DIVE", "DOOM"),
+    ("Axter","NA1"),
+    ("ShacoGuy", "NA99"),
+    ("Open Book", "NA1"),
+    ("noctivor","NA1"),
+    ("Sukuna","tawg")
+
+>>>>>>> 7513c3e (update commands.py and config.py)
 ]
